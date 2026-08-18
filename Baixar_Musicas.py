@@ -7,8 +7,9 @@ import os
 
 root = tk.Tk()
 root.withdraw()
+root.attributes('-topmost', True)
 
-url = input("Link: ")
+url = input("\nLink: ")
 pasta_destino = filedialog.askdirectory(title="Escolha uma Pasta:")
 
 if pasta_destino:
